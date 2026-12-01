@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:04:30.342381+00:00",
+  "generated_at": "2026-12-01T02:37:54.089522+00:00",
   "ward": {
     "number": "05",
     "name": "York South-Weston"
@@ -22,11 +22,11 @@
     "package_url": "https://open.toronto.ca/dataset/municipal-licensing-and-standards-investigation-activity/",
     "information_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
     "address_points_url": "https://open.toronto.ca/dataset/address-points-municipal-toronto-one-address-repository/",
-    "source_investigations": 55712,
-    "source_address_rows": 61036,
+    "source_investigations": 55719,
+    "source_address_rows": 61013,
     "ward_investigations": 3081,
     "matched_address_rows": 3421,
-    "nonmatched_address_rows": 57603,
+    "nonmatched_address_rows": 57580,
     "ambiguous_address_rows": 12,
     "investigations_with_deficiencies": 432,
     "deficiency_rows": 1191,
@@ -170623,8 +170623,8 @@
   ],
   "latest_digest": {
     "digest_date": "2026-11-30",
-    "captured_at": "2026-11-30T15:04:30.342381+00:00",
-    "previous_captured_at": "2026-11-29T20:42:08.135886+00:00",
+    "captured_at": "2026-12-01T02:37:54.089522+00:00",
+    "previous_captured_at": "2026-11-30T15:04:30.342381+00:00",
     "baseline": false,
     "property_baseline": false,
     "new_applications": [],
@@ -170642,8 +170642,8 @@
   "recent_digests": [
     {
       "digest_date": "2026-11-30",
-      "captured_at": "2026-11-30T15:04:30.342381+00:00",
-      "previous_captured_at": "2026-11-29T20:42:08.135886+00:00",
+      "captured_at": "2026-12-01T02:37:54.089522+00:00",
+      "previous_captured_at": "2026-11-30T15:04:30.342381+00:00",
       "baseline": false,
       "property_baseline": false,
       "new_applications": [],
