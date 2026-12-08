@@ -1,0 +1,18 @@
+{
+  "digest_date": "2026-12-07",
+  "captured_at": "2026-12-08T02:35:49.085685+00:00",
+  "previous_captured_at": "2026-12-06T20:44:14.951019+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [],
+  "changes": [],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 597,
+    "applications": 3394,
+    "open_applications": 500,
+    "property_investigations": 3099,
+    "new": 0,
+    "changed": 0
+  }
+}
