@@ -1,0 +1,472 @@
+{
+  "digest_date": "2026-12-18",
+  "captured_at": "2026-12-18T17:45:57.082530+00:00",
+  "previous_captured_at": "2026-12-17T17:58:00.680274+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [],
+  "changes": [
+    {
+      "application": {
+        "id": "5967114",
+        "application_number": "B0056/26EYK",
+        "reference_file": "B0056/26EYK",
+        "folder_name": "1322 & 1326 WESTON RD",
+        "folder_type": "CO",
+        "type_description": "Application for Consent",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-12-09",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "No description supplied.",
+        "planner": "Adam Wills",
+        "planner_email": "Adam.Wills@toronto.ca",
+        "planner_phone": "(416) 394-8123",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=8IGAPthcBU7Rwkp8eF0qig%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=8IGAPthcBU7Rwkp8eF0qig%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1322 WESTON RD",
+            "latitude": 43.6896927549,
+            "longitude": -79.4976007529
+          },
+          {
+            "address": "1326 WESTON RD",
+            "latitude": 43.6897953235,
+            "longitude": -79.4977941107
+          }
+        ],
+        "display_address": "1322 & 1326 WESTON RD",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "planner",
+          "label": "Assigned planner",
+          "before": "Committee of Adjustment - WET",
+          "after": "Adam Wills"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5963648",
+        "application_number": "A0367/26EYK",
+        "reference_file": "A0367/26EYK",
+        "folder_name": "4 BROME RD",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Hearing Scheduled",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-12-02",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-01-21",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "To legalize and to maintain an existing garden suite in the rear yard.",
+        "planner": "Annalisa Morra",
+        "planner_email": "Annalisa.Morra@toronto.ca",
+        "planner_phone": "(416) 394-2870",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=Gw0fuCiDqTskucI8GXjG2A%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=Gw0fuCiDqTskucI8GXjG2A%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "4 BROME RD",
+            "latitude": 43.715448475,
+            "longitude": -79.485474097
+          }
+        ],
+        "display_address": "4 BROME RD",
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Tentatively Scheduled",
+          "after": "Hearing Scheduled"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5958738",
+        "application_number": "A0371/26EYK",
+        "reference_file": "A0371/26EYK",
+        "folder_name": "134 TROWELL AVE",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Postponed",
+        "status_group": "Open",
+        "record_status": "X",
+        "submitted_date": "2026-11-23",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-04-17",
+        "community_meeting_date": null,
+        "last_modified_date": "2023-01-01",
+        "description": "To construct a third storey addition above the existing semi-detached building and to construct a new laneway suite in the rear yard. The altered building will be converted into a fourplex and the existing garage in the rear yard will be demolished.",
+        "planner": "Paul Posilovic",
+        "planner_email": "pposilo@toronto.ca",
+        "planner_phone": "(416) 394-8059",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=T8TOfJ1tx3houRTMx7eXjA%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=T8TOfJ1tx3houRTMx7eXjA%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "132 TROWELL AVE",
+            "latitude": 43.686194587,
+            "longitude": -79.472611732
+          },
+          {
+            "address": "134 TROWELL AVE",
+            "latitude": 43.686178534,
+            "longitude": -79.472677815
+          }
+        ],
+        "display_address": "134 TROWELL AVE",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-04-17"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5955799",
+        "application_number": "B0054/26EYK",
+        "reference_file": "B0054/26EYK",
+        "folder_name": "132 & 134 TROWELL AVE",
+        "folder_type": "CO",
+        "type_description": "Application for Consent",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-11-17",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-04-17",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "To obtain consent to sever the lot into two residential lots.",
+        "planner": "Paul Posilovic",
+        "planner_email": "pposilo@toronto.ca",
+        "planner_phone": "(416) 394-8059",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=wjr4TG2lg5th5Xqd8IPxnQ%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=wjr4TG2lg5th5Xqd8IPxnQ%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "132 TROWELL AVE",
+            "latitude": 43.686194587,
+            "longitude": -79.472611732
+          },
+          {
+            "address": "134 TROWELL AVE",
+            "latitude": 43.686178534,
+            "longitude": -79.472677815
+          }
+        ],
+        "display_address": "132 & 134 TROWELL AVE",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Postponed",
+          "after": "Accepted"
+        },
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-04-17"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5946516",
+        "application_number": "A0345/26EYK",
+        "reference_file": "A0345/26EYK",
+        "folder_name": "184 GRACEFIELD AVE",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Hearing Scheduled",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-10-30",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-01-21",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "To legalize and to maintain an existing rear covered deck with an attached shed.",
+        "planner": "Annalisa Morra",
+        "planner_email": "Annalisa.Morra@toronto.ca",
+        "planner_phone": "(416) 394-2870",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=6Fx5PHQwOvOiYHP7DLTkWg%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=6Fx5PHQwOvOiYHP7DLTkWg%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "184 GRACEFIELD AVE",
+            "latitude": 43.709520279,
+            "longitude": -79.492507929
+          }
+        ],
+        "display_address": "184 GRACEFIELD AVE",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Tentatively Scheduled",
+          "after": "Hearing Scheduled"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5946014",
+        "application_number": "A0336/26EYK",
+        "reference_file": "A0336/26EYK",
+        "folder_name": "49 JULIET CRES",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Postponed",
+        "status_group": "Open",
+        "record_status": "X",
+        "submitted_date": "2026-10-29",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-01-21",
+        "community_meeting_date": null,
+        "last_modified_date": "2023-01-01",
+        "description": "To legalize and to maintain the enclosed front porch and garden suite in the rear yard.",
+        "planner": "Adam Wills",
+        "planner_email": "Adam.Wills@toronto.ca",
+        "planner_phone": "(416) 394-8123",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NsdMABTlxY4VwXIB8r8UFQ%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NsdMABTlxY4VwXIB8r8UFQ%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "49 JULIET CRES",
+            "latitude": 43.68598144,
+            "longitude": -79.477104823
+          }
+        ],
+        "display_address": "49 JULIET CRES",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-01-21"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5895154",
+        "application_number": "B0033/26EYK",
+        "reference_file": "B0033/26EYK",
+        "folder_name": "1930 KEELE ST",
+        "folder_type": "CO",
+        "type_description": "Application for Consent",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-08-10",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-02-04",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "No description supplied.",
+        "planner": "Nicole Milrose",
+        "planner_email": "Nicole.Milrose@toronto.ca",
+        "planner_phone": "416-394-8065",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=dezSj8TRmFsG2DOO0E2VNQ%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=dezSj8TRmFsG2DOO0E2VNQ%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1930 KEELE ST",
+            "latitude": 43.6953889358,
+            "longitude": -79.4753517071
+          }
+        ],
+        "display_address": "1930 KEELE ST",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-02-04"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5895310",
+        "application_number": "A0259/26EYK",
+        "reference_file": "A0259/26EYK",
+        "folder_name": "1930 KEELE ST - PART 2",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-08-10",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-02-04",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "No description supplied.",
+        "planner": "Nicole Milrose",
+        "planner_email": "Nicole.Milrose@toronto.ca",
+        "planner_phone": "416-394-8065",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=SS2lq3WKoimCyUqYXGXcwA%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=SS2lq3WKoimCyUqYXGXcwA%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1930 KEELE ST",
+            "latitude": 43.6953889358,
+            "longitude": -79.4753517071
+          }
+        ],
+        "display_address": "1930 KEELE ST - PART 2",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-02-04"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5895225",
+        "application_number": "A0258/26EYK",
+        "reference_file": "A0258/26EYK",
+        "folder_name": "1930 KEELE ST- PART 1",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-08-10",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-02-04",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-18",
+        "description": "No description supplied.",
+        "planner": "Nicole Milrose",
+        "planner_email": "Nicole.Milrose@toronto.ca",
+        "planner_phone": "416-394-8065",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NdxwTRBXlVI3dN2YKk9QIg%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NdxwTRBXlVI3dN2YKk9QIg%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1930 KEELE ST",
+            "latitude": 43.6953889358,
+            "longitude": -79.4753517071
+          }
+        ],
+        "display_address": "1930 KEELE ST- PART 1",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-18"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-02-04"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 597,
+    "applications": 3417,
+    "open_applications": 492,
+    "property_investigations": 3122,
+    "new": 0,
+    "changed": 9
+  }
+}
