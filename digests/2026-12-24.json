@@ -1,0 +1,523 @@
+{
+  "digest_date": "2026-12-24",
+  "captured_at": "2026-12-24T18:57:18.443737+00:00",
+  "previous_captured_at": "2026-12-23T19:09:16.562917+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [],
+  "changes": [
+    {
+      "application": {
+        "id": "5967114",
+        "application_number": "B0056/26EYK",
+        "reference_file": "B0056/26EYK",
+        "folder_name": "1322 & 1326 WESTON RD",
+        "folder_type": "CO",
+        "type_description": "Application for Consent",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Accepted",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-12-09",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-24",
+        "description": "Section 57(1) of The Planning Act allows the assignment of authority to the Secretary-Treasurer, Committee of Adjustment or his/her designate to approve a Validation of Title.",
+        "planner": "Adam Wills",
+        "planner_email": "Adam.Wills@toronto.ca",
+        "planner_phone": "(416) 394-8123",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=8IGAPthcBU7Rwkp8eF0qig%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=8IGAPthcBU7Rwkp8eF0qig%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1322 WESTON RD",
+            "latitude": 43.6896927549,
+            "longitude": -79.4976007529
+          },
+          {
+            "address": "1326 WESTON RD",
+            "latitude": 43.6897953235,
+            "longitude": -79.4977941107
+          }
+        ],
+        "display_address": "1322 & 1326 WESTON RD",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "description",
+          "label": "Description / issue",
+          "before": "No description supplied.",
+          "after": "Section 57(1) of The Planning Act allows the assignment of authority to the Secretary-Treasurer, Committee of Adjustment or his/her designate to approve a Validation of Title."
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5953378",
+        "application_number": "A0350/26EYK",
+        "reference_file": "A0350/26EYK",
+        "folder_name": "4 EVERGLADES DR",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Hearing Scheduled",
+        "status_group": "Open",
+        "record_status": "X",
+        "submitted_date": "2026-11-12",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-02-18",
+        "community_meeting_date": null,
+        "last_modified_date": "2023-01-01",
+        "description": "To construct a second storey addition above the existing garage. The altered ancillary building will be converted into a garden suite.",
+        "planner": "Adam Wills",
+        "planner_email": "Adam.Wills@toronto.ca",
+        "planner_phone": "(416) 394-8123",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=eHTqaGz0Z6jM%2BlnzNBrx6g%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=eHTqaGz0Z6jM%2BlnzNBrx6g%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "4 EVERGLADES DR",
+            "latitude": 43.704159516,
+            "longitude": -79.502698454
+          }
+        ],
+        "display_address": "4 EVERGLADES DR",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": "2027-01-21",
+          "after": "2027-02-18"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5971778",
+        "investigation_id": "5971778",
+        "application_number": "26 284968 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "Closed",
+        "submitted_date": "2026-12-18",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "2450 WESTON RD",
+            "canonical_address": "2450 Weston Rd",
+            "latitude": 43.7075166163672,
+            "longitude": -79.534704529383
+          },
+          {
+            "address": "2450-2460 WESTON RD",
+            "canonical_address": "2450-2460 Weston Rd",
+            "latitude": 43.7074760852205,
+            "longitude": -79.5346399827842
+          }
+        ],
+        "display_address": "2450 WESTON RD",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Rescheduled",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-18",
+          "after": null
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5969722",
+        "investigation_id": "5969722",
+        "application_number": "26 283185 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Order Issued",
+        "status_group": "Open",
+        "record_status": "Order Issued",
+        "submitted_date": "2026-12-15",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": "2027-01-25",
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "2460 KEELE ST",
+            "canonical_address": "2460 Keele St",
+            "latitude": 43.7125360263671,
+            "longitude": -79.4793826268881
+          }
+        ],
+        "display_address": "2460 KEELE ST",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Rescheduled",
+          "after": "Order Issued"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-22",
+          "after": null
+        },
+        {
+          "field": "expiry_date",
+          "label": "Expiry date",
+          "before": null,
+          "after": "2027-01-25"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5963870",
+        "investigation_id": "5963870",
+        "application_number": "26 278105 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-12-02",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2027-01-04",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "105 HUMBER BLVD",
+            "canonical_address": "105 Humber Blvd",
+            "latitude": 43.6792084156004,
+            "longitude": -79.482490136281
+          },
+          {
+            "address": "111 HUMBER BLVD",
+            "canonical_address": "111 Humber Blvd",
+            "latitude": 43.6788882068756,
+            "longitude": -79.4815992769153
+          }
+        ],
+        "display_address": "105 HUMBER BLVD",
+        "first_seen": "2026-12-13",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-28",
+          "after": "2027-01-04"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5962012",
+        "investigation_id": "5962012",
+        "application_number": "26 276472 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "Closed",
+        "submitted_date": "2026-11-28",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "600 ROGERS RD",
+            "canonical_address": "600 Rogers Rd",
+            "latitude": 43.6822261167935,
+            "longitude": -79.4724519464462
+          }
+        ],
+        "display_address": "600 ROGERS RD",
+        "first_seen": "2026-12-06",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Rescheduled",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-21",
+          "after": null
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5954285",
+        "investigation_id": "5954285",
+        "application_number": "26 269729 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Order Issued",
+        "status_group": "Open",
+        "record_status": "Order Issued",
+        "submitted_date": "2026-11-11",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2026-11-16",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2026-11-16",
+        "next_inspection": "2026-12-29",
+        "expiry_date": "2026-12-08",
+        "deficiencies": [
+          {
+            "location": "Front dwelling door",
+            "sublocation": null,
+            "text": "An exterior door has a defective locking mechanism. Namely; the front dwelling unit door with existing latching mechanism does not properly engage when the door is brought to the closed position.",
+            "status": "Open"
+          },
+          {
+            "location": "Throughout Dwelling Unit",
+            "sublocation": null,
+            "text": "The property is not being kept free of pests.Namely; cockroach and mice present throughout the unit.",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "Front dwelling door — An exterior door has a defective locking mechanism. Namely; the front dwelling unit door with existing latching mechanism does not properly engage when the door is brought to the closed position. — Open | Throughout Dwelling Unit — The property is not being kept free of pests.Namely; cockroach and mice present throughout the unit. — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "2502 EGLINTON AVE W",
+            "canonical_address": "2502 Eglinton Ave W",
+            "latitude": 43.6915080163096,
+            "longitude": -79.4703234506448
+          }
+        ],
+        "display_address": "2502 EGLINTON AVE W",
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-21",
+          "after": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5904360",
+        "investigation_id": "5904360",
+        "application_number": "26 225189 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-08-25",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2027-01-04",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "814 JANE ST",
+            "canonical_address": "814 Jane St",
+            "latitude": 43.6737431137052,
+            "longitude": -79.4948884702111
+          }
+        ],
+        "display_address": "814 JANE ST",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-24"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-21",
+          "after": "2027-01-04"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 595,
+    "applications": 3435,
+    "open_applications": 488,
+    "property_investigations": 3142,
+    "new": 0,
+    "changed": 8
+  }
+}
