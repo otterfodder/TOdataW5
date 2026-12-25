@@ -1,0 +1,650 @@
+{
+  "digest_date": "2026-12-25",
+  "captured_at": "2026-12-25T18:51:21.784965+00:00",
+  "previous_captured_at": "2026-12-24T18:57:18.443737+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [
+    {
+      "id": "5974096",
+      "application_number": "26286960WET05MV",
+      "reference_file": null,
+      "folder_name": "6 ROBERT ST",
+      "folder_type": "MV",
+      "type_description": "Minor Variance",
+      "category": "coa",
+      "category_label": "Committee of Adjustment",
+      "status": "In Process",
+      "status_group": "Open",
+      "record_status": "I",
+      "submitted_date": "2026-12-24",
+      "completed_date": null,
+      "latest_milestone": "Not Applicable",
+      "latest_milestone_date": "1900-01-01",
+      "hearing_date": null,
+      "community_meeting_date": null,
+      "last_modified_date": "2026-12-25",
+      "description": "No description supplied.",
+      "planner": "Committee of Adjustment - WET",
+      "planner_email": "coa.ey@toronto.ca",
+      "planner_phone": "416-394-8060",
+      "aic_url": "https://app.toronto.ca/AIC/index.do?folderRsn=WhKCdc5nuoNFYBIucRvR3w%3D%3D",
+      "source_url": "https://app.toronto.ca/AIC/index.do?folderRsn=WhKCdc5nuoNFYBIucRvR3w%3D%3D",
+      "ward_number": "05",
+      "ward_name": "York South-Weston",
+      "addresses": [
+        {
+          "address": "6 ROBERT ST",
+          "latitude": 43.706505667,
+          "longitude": -79.520702386
+        }
+      ],
+      "display_address": "6 ROBERT ST",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25"
+    }
+  ],
+  "changes": [
+    {
+      "application": {
+        "id": "5967261",
+        "application_number": "A0389/26EYK",
+        "reference_file": "A0389/26EYK",
+        "folder_name": "24 GRAY AVE",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Tentatively Scheduled",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-12-09",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2027-02-04",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-25",
+        "description": "To construct a one-storey rear addition.",
+        "planner": "Adam Borsella",
+        "planner_email": "Adam.Borsella@toronto.ca",
+        "planner_phone": "(416) 394-8088",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=KQwBWIpgdBIzOBBS9%2F4O9w%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=KQwBWIpgdBIzOBBS9%2F4O9w%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "24 GRAY AVE",
+            "latitude": 43.6810074039,
+            "longitude": -79.4935294824
+          }
+        ],
+        "display_address": "24 GRAY AVE",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Accepted",
+          "after": "Tentatively Scheduled"
+        },
+        {
+          "field": "hearing_date",
+          "label": "Hearing date",
+          "before": null,
+          "after": "2027-02-04"
+        },
+        {
+          "field": "planner",
+          "label": "Assigned planner",
+          "before": "Committee of Adjustment - WET",
+          "after": "Adam Borsella"
+        },
+        {
+          "field": "description",
+          "label": "Description / issue",
+          "before": "No description supplied.",
+          "after": "To construct a one-storey rear addition."
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5945876",
+        "application_number": "A0332/26EYK",
+        "reference_file": "A0332/26EYK",
+        "folder_name": "40 HANEY AVE - FINAL AND BINDING",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "U",
+        "submitted_date": "2026-10-29",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2026-12-03",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-25",
+        "description": "To construct two-storey front and rear additions, a second storey addition above the existing dwelling, a new front porch and a rear yard deck.",
+        "planner": "Annalisa Morra",
+        "planner_email": "Annalisa.Morra@toronto.ca",
+        "planner_phone": "(416) 394-2870",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=uNsOpvxkzhTMjhLzhJd%2FLw%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=uNsOpvxkzhTMjhLzhJd%2FLw%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "40 HANEY AVE",
+            "latitude": 43.6735836155,
+            "longitude": -79.4972899337
+          }
+        ],
+        "display_address": "40 HANEY AVE - FINAL AND BINDING",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Approved",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5942723",
+        "application_number": "A0326/26EYK",
+        "reference_file": "A0326/26EYK",
+        "folder_name": "1328 LAWRENCE AVE W - FINAL AND BINDING",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "U",
+        "submitted_date": "2026-10-23",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2026-12-03",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-25",
+        "description": "To construct an ancillary structure (detached garage) in the rear yard.",
+        "planner": "Nicole Milrose",
+        "planner_email": "Nicole.Milrose@toronto.ca",
+        "planner_phone": "416-394-8065",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=XnfMIiFydHagXGL1qJx5Eg%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=XnfMIiFydHagXGL1qJx5Eg%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1328 LAWRENCE AVE W",
+            "latitude": 43.709865235,
+            "longitude": -79.47525505
+          }
+        ],
+        "display_address": "1328 LAWRENCE AVE W - FINAL AND BINDING",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Approved",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5939422",
+        "application_number": "A0320/26EYK",
+        "reference_file": "A0320/26EYK",
+        "folder_name": "69 FOXWELL ST - FINAL AND BINDING",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "U",
+        "submitted_date": "2026-10-19",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2026-12-03",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-25",
+        "description": "To enclose the existing front porch.",
+        "planner": "Adam Borsella",
+        "planner_email": "Adam.Borsella@toronto.ca",
+        "planner_phone": "(416) 394-8088",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NCGQ0BXzqlWO6KjROiwSdg%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=NCGQ0BXzqlWO6KjROiwSdg%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "69 FOXWELL ST",
+            "latitude": 43.670249611,
+            "longitude": -79.4974215576
+          }
+        ],
+        "display_address": "69 FOXWELL ST - FINAL AND BINDING",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Approved",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5918312",
+        "application_number": "A0325/26EYK",
+        "reference_file": "A0325/26EYK",
+        "folder_name": "48 BUSHEY AVE - FINAL AND BINDING",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "U",
+        "submitted_date": "2026-09-15",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": "2026-12-03",
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-25",
+        "description": "To legalize and to maintain an existing enclosed front porch and to maintain existing ancillary buildings (sheds) in the rear yard.",
+        "planner": "Annalisa Morra",
+        "planner_email": "Annalisa.Morra@toronto.ca",
+        "planner_phone": "(416) 394-2870",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=cMXr42pF2Ut8qUf38tLBdw%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=cMXr42pF2Ut8qUf38tLBdw%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "48 BUSHEY AVE",
+            "latitude": 43.683308745,
+            "longitude": -79.484783928
+          }
+        ],
+        "display_address": "48 BUSHEY AVE - FINAL AND BINDING",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Approved",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5961777",
+        "investigation_id": "5961777",
+        "application_number": "26 276265 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-11-27",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2027-01-15",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "300 KANE AVE",
+            "canonical_address": "300 Kane Ave",
+            "latitude": 43.6872494240615,
+            "longitude": -79.4694151111639
+          }
+        ],
+        "display_address": "300 KANE AVE",
+        "first_seen": "2026-12-06",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-18",
+          "after": "2027-01-15"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5946127",
+        "investigation_id": "5946127",
+        "application_number": "26 262480 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "Closed",
+        "submitted_date": "2026-10-29",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "5 BELLEVUE CRES",
+            "canonical_address": "5 Bellevue Cres",
+            "latitude": 43.6991315088855,
+            "longitude": -79.5152260119215
+          }
+        ],
+        "display_address": "5 BELLEVUE CRES",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Rescheduled",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-11-04",
+          "after": null
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5941067",
+        "investigation_id": "5941067",
+        "application_number": "26 258011 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-10-21",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2026-12-30",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "20 FALSTAFF AVE",
+            "canonical_address": "20 Falstaff Ave",
+            "latitude": 43.7162155347621,
+            "longitude": -79.5060076988575
+          }
+        ],
+        "display_address": "20 FALSTAFF AVE",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-11-02",
+          "after": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5514906",
+        "investigation_id": "5514906",
+        "application_number": "24 215170 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2024-09-19",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2024-09-24",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2024-09-24",
+        "next_inspection": "2027-02-01",
+        "expiry_date": "2024-12-30",
+        "deficiencies": [
+          {
+            "location": "Stairway",
+            "sublocation": null,
+            "text": "Handrails on both sides of stair or ramp 1,100mm in width or more not provided",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "Stairway — Handrails on both sides of stair or ramp 1,100mm in width or more not provided — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "45 GULLIVER RD",
+            "canonical_address": "45 Gulliver Rd",
+            "latitude": 43.698314129551,
+            "longitude": -79.4785483798842
+          }
+        ],
+        "display_address": "45 GULLIVER RD",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Expiry Date Extended",
+          "after": "Rescheduled"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-31",
+          "after": "2027-02-01"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5514857",
+        "investigation_id": "5514857",
+        "application_number": "24 215126 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2024-09-19",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": "2024-10-24",
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "45 GULLIVER RD",
+            "canonical_address": "45 Gulliver Rd",
+            "latitude": 43.698314129551,
+            "longitude": -79.4785483798842
+          }
+        ],
+        "display_address": "45 GULLIVER RD",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-25"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Expiry Date Extended",
+          "after": "Rescheduled"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 595,
+    "applications": 3434,
+    "open_applications": 484,
+    "property_investigations": 3141,
+    "new": 1,
+    "changed": 10
+  }
+}
