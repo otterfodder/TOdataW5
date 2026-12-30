@@ -1,0 +1,234 @@
+{
+  "digest_date": "2026-12-30",
+  "captured_at": "2026-12-30T23:39:29.592788+00:00",
+  "previous_captured_at": "2026-12-29T20:10:18.014948+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [
+    {
+      "id": "5974862",
+      "application_number": "26287636WET05CO",
+      "reference_file": null,
+      "folder_name": "195 & 161-181 MULOCK AVENUE AND 6 LLOYD AVENUE",
+      "folder_type": "CO",
+      "type_description": "Application for Consent",
+      "category": "coa",
+      "category_label": "Committee of Adjustment",
+      "status": "In Process",
+      "status_group": "Open",
+      "record_status": "I",
+      "submitted_date": "2026-12-29",
+      "completed_date": null,
+      "latest_milestone": "Not Applicable",
+      "latest_milestone_date": "1900-01-01",
+      "hearing_date": null,
+      "community_meeting_date": null,
+      "last_modified_date": "2026-12-30",
+      "description": "No description supplied.",
+      "planner": "Committee of Adjustment - WET",
+      "planner_email": "coa.ey@toronto.ca",
+      "planner_phone": "416-394-8060",
+      "aic_url": "https://app.toronto.ca/AIC/index.do?folderRsn=iNVueg8ucED8TRAl%2B5fiIw%3D%3D",
+      "source_url": "https://app.toronto.ca/AIC/index.do?folderRsn=iNVueg8ucED8TRAl%2B5fiIw%3D%3D",
+      "ward_number": "05",
+      "ward_name": "York South-Weston",
+      "addresses": [
+        {
+          "address": "161 MULOCK AVE",
+          "latitude": 43.671902695,
+          "longitude": -79.465919398
+        },
+        {
+          "address": "163 MULOCK AVE",
+          "latitude": 43.671921688,
+          "longitude": -79.466011524
+        },
+        {
+          "address": "165 MULOCK AVE",
+          "latitude": 43.671972767,
+          "longitude": -79.466021652
+        },
+        {
+          "address": "167 MULOCK AVE",
+          "latitude": 43.672027225,
+          "longitude": -79.46605178
+        },
+        {
+          "address": "169 MULOCK AVE",
+          "latitude": 43.672072716,
+          "longitude": -79.466071236
+        },
+        {
+          "address": "171 MULOCK AVE",
+          "latitude": 43.672108897,
+          "longitude": -79.466081136
+        },
+        {
+          "address": "175 MULOCK AVE",
+          "latitude": 43.672175158,
+          "longitude": -79.46605001
+        },
+        {
+          "address": "177 MULOCK AVE",
+          "latitude": 43.672225873,
+          "longitude": -79.466048171
+        },
+        {
+          "address": "179 MULOCK AVE",
+          "latitude": 43.672264505,
+          "longitude": -79.466069938
+        },
+        {
+          "address": "181 MULOCK AVE",
+          "latitude": 43.672294941,
+          "longitude": -79.466140482
+        },
+        {
+          "address": "195 MULOCK AVE",
+          "latitude": 43.672492031,
+          "longitude": -79.46616436
+        },
+        {
+          "address": "6 LLOYD AVE",
+          "latitude": 43.671785182,
+          "longitude": -79.46545844
+        }
+      ],
+      "display_address": "195 & 161-181 MULOCK AVENUE AND 6 LLOYD AVENUE",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30"
+    }
+  ],
+  "changes": [
+    {
+      "application": {
+        "id": "property:5964749",
+        "investigation_id": "5964749",
+        "application_number": "26 278888 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-12-04",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2027-01-06",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "33 KING ST",
+            "canonical_address": "33 King St",
+            "latitude": 43.7023585388675,
+            "longitude": -79.5189130364757
+          }
+        ],
+        "display_address": "33 KING ST",
+        "first_seen": "2026-12-21",
+        "last_seen": "2026-12-30"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-14",
+          "after": "2027-01-06"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5873906",
+        "investigation_id": "5873906",
+        "application_number": "26 198213 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Order Issued",
+        "status_group": "Open",
+        "record_status": "Order Issued",
+        "submitted_date": "2026-07-03",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2026-07-09",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2026-07-09",
+        "next_inspection": "2026-12-30",
+        "expiry_date": "2026-08-10",
+        "deficiencies": [
+          {
+            "location": "Throughout Dwelling Unit",
+            "sublocation": null,
+            "text": "Ceiling not maintained free of holes, cracks, damaged and deteriorated materials.Namely, ceiling is not maintained free of stains.",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "Throughout Dwelling Unit — Ceiling not maintained free of holes, cracks, damaged and deteriorated materials.Namely, ceiling is not maintained free of stains. — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "24 PINEHILL CRES",
+            "canonical_address": "24 Pinehill Cres",
+            "latitude": 43.6883233515178,
+            "longitude": -79.5017893787891
+          }
+        ],
+        "display_address": "24 PINEHILL CRES",
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-30"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-24",
+          "after": "2026-12-30"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 607,
+    "applications": 3461,
+    "open_applications": 501,
+    "property_investigations": 3167,
+    "new": 1,
+    "changed": 2
+  }
+}
