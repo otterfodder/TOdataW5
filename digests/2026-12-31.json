@@ -1,0 +1,212 @@
+{
+  "digest_date": "2026-12-31",
+  "captured_at": "2026-12-31T19:59:24.415599+00:00",
+  "previous_captured_at": "2026-12-30T23:39:29.592788+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [],
+  "changes": [
+    {
+      "application": {
+        "id": "5974862",
+        "application_number": "26287636WET05CO",
+        "reference_file": null,
+        "folder_name": "195 & 161-181 MULOCK AVENUE AND 6 LLOYD AVENUE",
+        "folder_type": "CO",
+        "type_description": "Application for Consent",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "In Progress",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-12-29",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-31",
+        "description": "No description supplied.",
+        "planner": "Committee of Adjustment - WET",
+        "planner_email": "coa.ey@toronto.ca",
+        "planner_phone": "416-394-8060",
+        "aic_url": "https://app.toronto.ca/AIC/index.do?folderRsn=iNVueg8ucED8TRAl%2B5fiIw%3D%3D",
+        "source_url": "https://app.toronto.ca/AIC/index.do?folderRsn=iNVueg8ucED8TRAl%2B5fiIw%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "161 MULOCK AVE",
+            "latitude": 43.671902695,
+            "longitude": -79.465919398
+          },
+          {
+            "address": "163 MULOCK AVE",
+            "latitude": 43.671921688,
+            "longitude": -79.466011524
+          },
+          {
+            "address": "165 MULOCK AVE",
+            "latitude": 43.671972767,
+            "longitude": -79.466021652
+          },
+          {
+            "address": "167 MULOCK AVE",
+            "latitude": 43.672027225,
+            "longitude": -79.46605178
+          },
+          {
+            "address": "169 MULOCK AVE",
+            "latitude": 43.672072716,
+            "longitude": -79.466071236
+          },
+          {
+            "address": "171 MULOCK AVE",
+            "latitude": 43.672108897,
+            "longitude": -79.466081136
+          },
+          {
+            "address": "175 MULOCK AVE",
+            "latitude": 43.672175158,
+            "longitude": -79.46605001
+          },
+          {
+            "address": "177 MULOCK AVE",
+            "latitude": 43.672225873,
+            "longitude": -79.466048171
+          },
+          {
+            "address": "179 MULOCK AVE",
+            "latitude": 43.672264505,
+            "longitude": -79.466069938
+          },
+          {
+            "address": "181 MULOCK AVE",
+            "latitude": 43.672294941,
+            "longitude": -79.466140482
+          },
+          {
+            "address": "195 MULOCK AVE",
+            "latitude": 43.672492031,
+            "longitude": -79.46616436
+          },
+          {
+            "address": "6 LLOYD AVE",
+            "latitude": 43.671785182,
+            "longitude": -79.46545844
+          }
+        ],
+        "display_address": "195 & 161-181 MULOCK AVENUE AND 6 LLOYD AVENUE",
+        "first_seen": "2026-12-30",
+        "last_seen": "2026-12-31"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "In Process",
+          "after": "In Progress"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "5028388",
+        "application_number": "21241239WET05SA",
+        "reference_file": null,
+        "folder_name": "1860 - 1868 KEELE ST",
+        "folder_type": "SA",
+        "type_description": "Site Plan Approval",
+        "category": "planning",
+        "category_label": "Community Planning",
+        "status": "NOAC Issued",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2021-11-24",
+        "completed_date": "2021-12-18",
+        "latest_milestone": "Notice of Approval Conditions Issued",
+        "latest_milestone_date": "2026-12-22",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": "2026-12-31",
+        "description": "Proposed height increase from 19 to 24 storeys. C of A approved 21,406 m2 GFA. Resubmission proposes 21,334 m2 GFA. Proposed development of a 16-storey mixed use building with 272 residential units and 393m² of retail space. The development would have a total gross floor area of 17460m².",
+        "planner": "Prabhat Dahal",
+        "planner_email": "Prabhat.Dahal@toronto.ca",
+        "planner_phone": "416-338-7483",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=y456vzXVJK7GEh5fxkrNCA%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=y456vzXVJK7GEh5fxkrNCA%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "1860 A KEELE ST",
+            "latitude": 43.690956669,
+            "longitude": -79.474353798
+          },
+          {
+            "address": "1860 KEELE ST",
+            "latitude": 43.690921839,
+            "longitude": -79.474281043
+          },
+          {
+            "address": "1862 KEELE ST",
+            "latitude": 43.691064491,
+            "longitude": -79.474336479
+          },
+          {
+            "address": "1864 KEELE ST",
+            "latitude": 43.691166665,
+            "longitude": -79.474341975
+          },
+          {
+            "address": "1866 A KEELE ST",
+            "latitude": 43.69125855,
+            "longitude": -79.474429757
+          },
+          {
+            "address": "1866 KEELE ST",
+            "latitude": 43.691221083,
+            "longitude": -79.474413173
+          },
+          {
+            "address": "1868 KEELE ST",
+            "latitude": 43.691366811,
+            "longitude": -79.474404066
+          }
+        ],
+        "display_address": "1860 - 1868 KEELE ST",
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-12-31"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Under Review",
+          "after": "NOAC Issued"
+        },
+        {
+          "field": "latest_milestone",
+          "label": "Latest milestone",
+          "before": "Notice of Complete Application Issued",
+          "after": "Notice of Approval Conditions Issued"
+        },
+        {
+          "field": "latest_milestone_date",
+          "label": "Milestone date",
+          "before": "2022-01-21",
+          "after": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 607,
+    "applications": 3461,
+    "open_applications": 501,
+    "property_investigations": 3167,
+    "new": 0,
+    "changed": 2
+  }
+}
