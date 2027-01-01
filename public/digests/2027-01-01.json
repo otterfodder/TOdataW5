@@ -1,0 +1,433 @@
+{
+  "digest_date": "2027-01-01",
+  "captured_at": "2027-01-01T20:04:54.762726+00:00",
+  "previous_captured_at": "2026-12-31T19:59:24.415599+00:00",
+  "baseline": false,
+  "property_baseline": false,
+  "new_applications": [],
+  "changes": [
+    {
+      "application": {
+        "id": "5946433",
+        "application_number": "A0364/26EYK",
+        "reference_file": "A0364/26EYK",
+        "folder_name": "429 MAPLE LEAF DR",
+        "folder_type": "MV",
+        "type_description": "Minor Variance",
+        "category": "coa",
+        "category_label": "Committee of Adjustment",
+        "status": "Postponed",
+        "status_group": "Open",
+        "record_status": "U",
+        "submitted_date": "2026-10-30",
+        "completed_date": null,
+        "latest_milestone": "Not Applicable",
+        "latest_milestone_date": "1900-01-01",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": "2027-01-01",
+        "description": "To construct a new detached fourplex and a new garden suite in the rear yard.",
+        "planner": "Paul Posilovic",
+        "planner_email": "pposilo@toronto.ca",
+        "planner_phone": "(416) 394-8059",
+        "aic_url": "http://app.toronto.ca/AIC/index.do?folderRsn=0XazAIYWhqqCf62RWzslbA%3D%3D",
+        "source_url": "http://app.toronto.ca/AIC/index.do?folderRsn=0XazAIYWhqqCf62RWzslbA%3D%3D",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "429 MAPLE LEAF DR",
+            "latitude": 43.714211479,
+            "longitude": -79.480957875
+          }
+        ],
+        "display_address": "429 MAPLE LEAF DR",
+        "first_seen": "2026-11-24",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "description",
+          "label": "Description / issue",
+          "before": "No description supplied.",
+          "after": "To construct a new detached fourplex and a new garden suite in the rear yard."
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5944310",
+        "investigation_id": "5944310",
+        "application_number": "26 260893 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Rescheduled",
+        "status_group": "Open",
+        "record_status": "Rescheduled",
+        "submitted_date": "2026-10-27",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": "2027-02-01",
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "15 WESTON DOWNS AVE",
+            "canonical_address": "15 Weston Downs Ave",
+            "latitude": 43.7101047599616,
+            "longitude": -79.5295143820593
+          }
+        ],
+        "display_address": "15 WESTON DOWNS AVE",
+        "first_seen": "2026-11-24",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-11-27",
+          "after": "2027-02-01"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5918465",
+        "investigation_id": "5918465",
+        "application_number": "26 237816 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Order Issued",
+        "status_group": "Open",
+        "record_status": "Order Issued",
+        "submitted_date": "2026-09-03",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2026-09-16",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2026-09-16",
+        "next_inspection": "2027-01-08",
+        "expiry_date": "2026-10-19",
+        "deficiencies": [
+          {
+            "location": "Bedroom",
+            "sublocation": null,
+            "text": "Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials. Namely, the bedroom.",
+            "status": "Open"
+          },
+          {
+            "location": "Closet",
+            "sublocation": null,
+            "text": "Closet - Ceiling not maintained free of holes, cracks, damaged and deteriorated materials.",
+            "status": "Open"
+          },
+          {
+            "location": "Closet",
+            "sublocation": null,
+            "text": "Closet - Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials.",
+            "status": "Open"
+          },
+          {
+            "location": "Stairway - Basement to 1st Floor - Rear",
+            "sublocation": null,
+            "text": "Ceiling not maintained free of holes, cracks, damaged and deteriorated materials. Namely, wall in the basement stairway.",
+            "status": "Open"
+          },
+          {
+            "location": "Throughout Dwelling Unit",
+            "sublocation": null,
+            "text": "Ceiling not maintained free of holes, cracks, damaged and deteriorated materials. Namely, all Bedrooms, Kitchen and Office room.",
+            "status": "Open"
+          },
+          {
+            "location": "kitchen",
+            "sublocation": null,
+            "text": "Kitchen Backsplash - Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials. Namely stove backsplash.",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "Bedroom — Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials. Namely, the bedroom. — Open | Closet — Closet - Ceiling not maintained free of holes, cracks, damaged and deteriorated materials. — Open | Closet — Closet - Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials. — Open | Stairway - Basement to 1st Floor - Rear — Ceiling not maintained free of holes, cracks, damaged and deteriorated materials. Namely, wall in the basement stairway. — Open | Throughout Dwelling Unit — Ceiling not maintained free of holes, cracks, damaged and deteriorated materials. Namely, all Bedrooms, Kitchen and Office room. — Open | kitchen — Kitchen Backsplash - Wall(s) not maintained free of holes, cracks, damaged and deteriorated materials. Namely stove backsplash. — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "2636 EGLINTON AVE W",
+            "canonical_address": "2636 Eglinton Ave W",
+            "latitude": 43.6905663165501,
+            "longitude": -79.4741308561732
+          }
+        ],
+        "display_address": "2636 EGLINTON AVE W",
+        "first_seen": "2026-12-03",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-29",
+          "after": "2027-01-08"
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5873906",
+        "investigation_id": "5873906",
+        "application_number": "26 198213 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "Closed",
+        "submitted_date": "2026-07-03",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2026-07-09",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2026-07-09",
+        "next_inspection": null,
+        "expiry_date": null,
+        "deficiencies": [
+          {
+            "location": "Throughout Dwelling Unit",
+            "sublocation": null,
+            "text": "Ceiling not maintained free of holes, cracks, damaged and deteriorated materials.Namely, ceiling is not maintained free of stains.",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "Throughout Dwelling Unit — Ceiling not maintained free of holes, cracks, damaged and deteriorated materials.Namely, ceiling is not maintained free of stains. — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "24 PINEHILL CRES",
+            "canonical_address": "24 Pinehill Cres",
+            "latitude": 43.6883233515178,
+            "longitude": -79.5017893787891
+          }
+        ],
+        "display_address": "24 PINEHILL CRES",
+        "first_seen": "2026-12-03",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Order Issued",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        },
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-30",
+          "after": null
+        },
+        {
+          "field": "expiry_date",
+          "label": "Expiry date",
+          "before": "2026-08-10",
+          "after": null
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5871299",
+        "investigation_id": "5871299",
+        "application_number": "26 195917 PRS 00 IR",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Property Standards",
+        "investigation_type": "Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Closed",
+        "status_group": "Closed",
+        "record_status": "Closed",
+        "submitted_date": "2026-07-03",
+        "completed_date": null,
+        "latest_milestone": null,
+        "latest_milestone_date": null,
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Property Standards / ---",
+        "issue": "Property Standards / ---",
+        "notice_or_order_date": null,
+        "next_inspection": null,
+        "expiry_date": null,
+        "deficiencies": [],
+        "deficiency_summary": null,
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "24 PINEHILL CRES",
+            "canonical_address": "24 Pinehill Cres",
+            "latitude": 43.6883233515178,
+            "longitude": -79.5017893787891
+          }
+        ],
+        "display_address": "24 PINEHILL CRES",
+        "first_seen": "2026-12-03",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "status",
+          "label": "Status",
+          "before": "Order Issued",
+          "after": "Closed"
+        },
+        {
+          "field": "status_group",
+          "label": "Open / closed group",
+          "before": "Open",
+          "after": "Closed"
+        },
+        {
+          "field": "expiry_date",
+          "label": "Expiry date",
+          "before": "2026-08-10",
+          "after": null
+        }
+      ]
+    },
+    {
+      "application": {
+        "id": "property:5897234",
+        "investigation_id": "5897234",
+        "application_number": "26 218876 PRS 00 IV",
+        "reference_file": null,
+        "folder_name": null,
+        "folder_type": "PRS",
+        "type_description": "Order Issued Property Standards",
+        "investigation_type": "Order Issued Property Standards",
+        "category": "property",
+        "category_label": "Property Standards",
+        "status": "Order Issued",
+        "status_group": "Open",
+        "record_status": "Order Issued",
+        "submitted_date": "2026-06-25",
+        "completed_date": null,
+        "latest_milestone": "Notice / order issued",
+        "latest_milestone_date": "2026-08-14",
+        "hearing_date": null,
+        "community_meeting_date": null,
+        "last_modified_date": null,
+        "description": "Order Issued Property Standards / Order to Comply",
+        "issue": "Order Issued Property Standards / Order to Comply",
+        "notice_or_order_date": "2026-08-14",
+        "next_inspection": "2027-01-15",
+        "expiry_date": "2026-10-16",
+        "deficiencies": [
+          {
+            "location": null,
+            "sublocation": null,
+            "text": "The tree, plant, limb or branch, which is located on the property is dead and has not been removed or otherwise pruned to remove the dead portion.",
+            "status": "Open"
+          }
+        ],
+        "deficiency_summary": "The tree, plant, limb or branch, which is located on the property is dead and has not been removed or otherwise pruned to remove the dead portion. — Open",
+        "planner": null,
+        "planner_email": null,
+        "planner_phone": null,
+        "aic_url": null,
+        "source_url": "https://secure.toronto.ca/InvestigationActivity/setup.do?action=init",
+        "ward_number": "05",
+        "ward_name": "York South-Weston",
+        "addresses": [
+          {
+            "address": "35 LONBOROUGH AVE",
+            "canonical_address": "35 Lonborough Ave",
+            "latitude": 43.6939204377939,
+            "longitude": -79.4685816556152
+          }
+        ],
+        "display_address": "35 LONBOROUGH AVE",
+        "first_seen": "2026-12-03",
+        "last_seen": "2027-01-01"
+      },
+      "changes": [
+        {
+          "field": "next_inspection",
+          "label": "Next inspection",
+          "before": "2026-12-29",
+          "after": "2027-01-15"
+        }
+      ]
+    }
+  ],
+  "submitted_today": [],
+  "counts": {
+    "address_rows": 604,
+    "applications": 3458,
+    "open_applications": 499,
+    "property_investigations": 3167,
+    "new": 0,
+    "changed": 6
+  }
+}
